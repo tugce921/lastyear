@@ -19,6 +19,10 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
+<<<<<<< Updated upstream
 		SolutionGuid = {C5F4D0C2-08D3-41F5-A8D8-DC912A7F8AC9}
+=======
+		SolutionGuid = {78BB53C3-4797-4835-8EAD-98370C66FCB6}
+>>>>>>> Stashed changes
 	EndGlobalSection
 EndGlobal

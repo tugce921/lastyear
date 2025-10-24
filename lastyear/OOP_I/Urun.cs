@@ -3,11 +3,15 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+<<<<<<< Updated upstream
 
+=======
+>>>>>>> Stashed changes
 namespace OOP_I
 {
     internal class Urun
     {
+<<<<<<< Updated upstream
         private int id;
 
         //özellikl
@@ -41,5 +45,19 @@ namespace OOP_I
 
         }
 
+=======
+       private int id;
+       //özellik
+       //1-property'nin kullanacağı değişkeni tanımla
+       public int UrunId
+         {
+              //2-get ve set metotlarını tanımla
+              get { return id; }
+              set { id = value; }
+         }
+         //C# 3.0 ile gelen otomatik özellikler
+         //İhtiyacı olan değişkeni kendisi oluşturur
+         public string UrunAdi { get; set; }
+>>>>>>> Stashed changes
     }
 }

@@ -1,4 +1,5 @@
 using OOP_I;
+<<<<<<< Updated upstream
 using System;
 
 namespace OOP_I
@@ -16,3 +17,7 @@ namespace OOP_I
 		}
 	}
 }
+=======
+Console.WriteLine("NYP");
+Urun urun1 = new Urun();    
+>>>>>>> Stashed changes
