@@ -1,5 +1,5 @@
-using OOP_I;
+//using OOP_I;
 
-Console.WriteLine("NYP");
+//Console.WriteLine("NYP");
 
-Urun urun = new Urun();
+//Urun urun = new Urun();
